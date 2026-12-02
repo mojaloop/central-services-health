@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "24.13.2",
+    "@types/node": "26.6.11",
     "@types/sinon": "22.0.2",
     "@types/tape": "5.8.1",
     "@typescript-eslint/eslint-plugin": "8.74.0",
