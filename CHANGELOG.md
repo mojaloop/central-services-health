@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [15.2.5](https://github.com/mojaloop/central-services-metrics/compare/v15.2.4...v15.2.5) (2026-12-04)
+
 ### [15.2.4](https://github.com/mojaloop/central-services-metrics/compare/v15.2.3...v15.2.4) (2026-10-05)
 
 
